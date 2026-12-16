@@ -109,20 +109,93 @@ section ul{padding-left:22px;line-height:1.8}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Peacetar Pink",
-  "alternateName": "พีสต้าร์พิ้ง",
-  "legalName": "พิชิตชัย สมอาสา",
-  "birthDate": "1999-11-01",
-  "birthPlace": {"@type": "Place", "name": "Bueng Kan, Thailand"},
-  "height": {"@type": "QuantitativeValue", "value": 166, "unitCode": "CMT"},
-  "jobTitle": ["Songwriter", "Singer", "Music Producer"],
-  "description": "Peacetar Pink (พีสต้าร์พิ้ง) is an independent artist from Bueng Kan, Thailand.",
-  "sameAs": [
-    "https://www.youtube.com/@peacetarpink",
-    "https://www.instagram.com/peacetar_pink",
-    "https://www.tiktok.com/@peacetarpink",
-    "https://www.facebook.com/share/1QsaBTBgdu/"
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://peacetarpink.github.io/#person",
+      "name": "Peacetar Pink",
+      "alternateName": [
+        "พีสต้าร์พิ้ง",
+        "peacetarpink",
+        "PeacetarPink",
+        "Peace Tar Pink",
+        "พีสตาร์พิ้ง",
+        "พีสต้าพิ้ง",
+        "พีสต้าร์ พิ้ง",
+        "ต้าพิ้ง",
+        "ต้า Peacetar Pink"
+      ],
+      "legalName": "พิชิตชัย สมอาสา",
+      "birthDate": "1999-11-01",
+      "birthPlace": {
+        "@type": "Place",
+        "name": "Bueng Kan, Thailand"
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "value": 166,
+        "unitCode": "CMT"
+      },
+      "jobTitle": [
+        "Songwriter",
+        "Singer",
+        "Music Producer"
+      ],
+      "description": "Peacetar Pink (พีสต้าร์พิ้ง) is an independent artist from Bueng Kan, Thailand. ศิลปินอิสระจากจังหวัดบึงกาฬ ประเทศไทย",
+      "url": "https://peacetarpink.github.io/",
+      "image": "https://peacetarpink.github.io/icon-512.png",
+      "mainEntityOfPage": {
+        "@id": "https://peacetarpink.github.io/#webpage"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@peacetarpink",
+        "https://www.instagram.com/peacetar_pink",
+        "https://www.tiktok.com/@peacetarpink",
+        "https://www.facebook.com/share/1QsaBTBgdu/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://peacetarpink.github.io/#website",
+      "url": "https://peacetarpink.github.io/",
+      "name": "Peacetar Pink (พีสต้าร์พิ้ง) Official Artist Website",
+      "alternateName": [
+        "พีสต้าร์พิ้ง",
+        "peacetarpink",
+        "Peacetar Pink"
+      ],
+      "inLanguage": [
+        "th",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://peacetarpink.github.io/#person"
+      },
+      "about": {
+        "@id": "https://peacetarpink.github.io/#person"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://peacetarpink.github.io/#webpage",
+      "url": "https://peacetarpink.github.io/",
+      "name": "พีสต้าร์พิ้ง (Peacetar Pink) | Official Artist Website",
+      "description": "Peacetar Pink (พีสต้าร์พิ้ง) — ประวัติศิลปินอิสระจากจังหวัดบึงกาฬ ประเทศไทย เส้นทางดนตรีและผลงานเพลง",
+      "isPartOf": {
+        "@id": "https://peacetarpink.github.io/#website"
+      },
+      "about": {
+        "@id": "https://peacetarpink.github.io/#person"
+      },
+      "mainEntity": {
+        "@id": "https://peacetarpink.github.io/#person"
+      },
+      "primaryImageOfPage": "https://peacetarpink.github.io/icon-512.png",
+      "inLanguage": [
+        "th",
+        "en"
+      ]
+    }
   ]
 }
 </script>
