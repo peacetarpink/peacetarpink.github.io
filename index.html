@@ -1795,6 +1795,904 @@ header .lang-nav a:not(#_):hover {
   color: #ff3b9a !important;
 }
 </style>
+
+<style id="pp-step1-color">
+/* STEP 1 ONLY: Strict 60 / 30 / 10 Color Palette (Black / White / Single Pink)
+   No text, layout, font, spacing, blur, or script changes yet. */
+:root,
+:root:not(#_),
+:root[data-theme="dark"] {
+  --bg: #080808 !important;
+  --card: #111111 !important;
+  --surface: #111111 !important;
+  --surface-2: #161616 !important;
+  --ink: #f4f4f2 !important;
+  --text: #f4f4f2 !important;
+  --muted: #a3a39e !important;
+  --muted-2: #8a8a85 !important;
+  --pink: #ff3b9a !important;
+  --pink-bright: #ff3b9a !important;
+  --violet: #111111 !important;
+  --line: rgba(244, 244, 242, 0.14) !important;
+  color-scheme: dark !important;
+}
+
+/* 60% Pure Black base — remove purple backgrounds */
+html, body, header {
+  background: #080808 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+.artist-nav {
+  background: rgba(8, 8, 8, 0.92) !important;
+  border-top-color: rgba(244, 244, 242, 0.08) !important;
+  border-bottom-color: rgba(244, 244, 242, 0.14) !important;
+}
+section,
+#bio-th .pp-row,
+#bio-en .pp-row,
+.pp-row .pp-bio-card,
+.pp-row .pp-photo,
+#ผลงาน .pp-latest,
+.pp-work-bar,
+.pp-work-bar a,
+.pp-filmstrip-wrap,
+.profile-table th,
+.profile-table td,
+.pp-creator-note,
+footer {
+  border-color: rgba(244, 244, 242, 0.14) !important;
+}
+.logo-origin-item {
+  background: #111111 !important;
+  border-color: rgba(244, 244, 242, 0.14) !important;
+}
+.chips b {
+  background: #111111 !important;
+  border-color: rgba(244, 244, 242, 0.16) !important;
+  color: #f4f4f2 !important;
+}
+.profile-table-wrap,
+.profile-table th {
+  background: #111111 !important;
+}
+
+/* 30% Clean White / Neutral Gray text — remove purple tint */
+body,
+section p,
+section li,
+.pp-row .pp-bio-card,
+.pp-row .pp-bio-card h3,
+.pp-row .pp-bio-card p,
+.pp-row .pp-bio-card strong,
+.pp-row .pp-bio-card li,
+.profile-table td,
+.pp-pager button,
+header h1,
+.artist-wordmark,
+.artist-nav-links a:hover {
+  color: #f4f4f2 !important;
+}
+header h1 {
+  color: transparent !important;
+  -webkit-text-stroke-color: #f4f4f2 !important;
+}
+.tag,
+header .sub,
+.artist-nav-links a,
+.profile-table th,
+.pp-pager,
+.pp-filmstrip-head,
+.pp-work-bar .sub,
+.logo-origin-item span,
+.pp-creator-note,
+.pp-creator-note p,
+footer {
+  color: #a3a39e !important;
+}
+.pp-string path {
+  stroke: rgba(244, 244, 242, 0.35) !important;
+}
+.artist-wordmark::after {
+  background: #ff3b9a !important;
+  box-shadow: 8px 0 0 #f4f4f2 !important;
+}
+header h1::after {
+  background: #ff3b9a !important;
+  box-shadow: 10px -7px 0 -1px #f4f4f2 !important;
+}
+
+/* 10% Single Peacetar Pink (#ff3b9a) — remove violet #7a4bd6 and mismatched pinks */
+header h1 span,
+.artist-wordmark span,
+.artist-nav-links a[aria-current],
+.artist-nav-links a:hover,
+.artist-nav-links a:focus-visible,
+.pp-work-bar a:hover,
+.pp-work-bar a:active,
+header .btn:not(#_):hover,
+#ติดตาม .pp-soc:not(#_):hover,
+#ติดตาม .pp-back-top:not(#_):hover {
+  color: #ff3b9a !important;
+}
+.artist-nav-links a::after {
+  background: #ff3b9a !important;
+}
+::selection {
+  background: #ff3b9a !important;
+  color: #080808 !important;
+}
+.pp-scroll-bar {
+  background: #ff3b9a !important;
+  box-shadow: none !important;
+}
+section h2::after {
+  background: #ff3b9a !important;
+}
+.pp-filmstrip {
+  scrollbar-color: #ff3b9a transparent !important;
+}
+.pp-filmstrip img:hover,
+.pp-filmstrip img:active {
+  border-color: #ff3b9a !important;
+}
+.pp-pager button:focus-visible,
+a:focus-visible {
+  outline-color: #ff3b9a !important;
+}
+</style>
+
+
+<style id="pp-step2-no-ai-fx">
+/* STEP 2 ONLY: Remove AI visual gimmicks (glows, blur, shadows, floating bg, outlined stroke h1, idle pulsing)
+   Builds on Step 1 colors. Text, content, fonts, spacing, gallery, and guitar-string slider remain untouched. */
+
+/* 1) Remove floating watermark background layer & scroll progress bar */
+.pp-bg-layer,
+.pp-scroll-bar {
+  display: none !important;
+}
+
+/* 2) Remove glassmorphism blur from sticky nav -> crisp solid black */
+.artist-nav {
+  background: #080808 !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* 3) Strip neon glows, drop-shadows, text-shadows & box-shadows */
+.hero-img,
+.btn,
+header .btn,
+.logo-origin-item,
+.logo-origin-item:hover,
+.pp-soc,
+.pp-soc:hover,
+#รูป .grid img,
+#รูป .grid img:hover,
+.pp-bio-card,
+.pp-card-light,
+.pp-card-accent {
+  box-shadow: none !important;
+}
+.pp-logo-thumb {
+  filter: none !important;
+}
+header h1 span,
+.artist-wordmark:hover {
+  text-shadow: none !important;
+}
+.logo-origin-item:last-child::after,
+.btn::before,
+header .btn::before {
+  display: none !important;
+  content: none !important;
+}
+section h2::after,
+section h2::before {
+  display: none !important;
+  content: none !important;
+}
+
+/* 4) Solid crisp H1 (remove hollow -webkit-text-stroke cliché), keep signature 2-dot pick-logo motif */
+header h1 {
+  color: #f4f4f2 !important;
+  -webkit-text-stroke: 0 transparent !important;
+}
+
+/* 5) Remove idle floating/breathing/pulsing animations (keep guitar-string pluck & smooth hover) */
+header .hero-img,
+header .tag,
+header h1,
+header h1::after,
+header .sub,
+header .btn,
+header .lang-nav,
+.artist-wordmark::after,
+.logo-origin-item:last-child img {
+  animation: none !important;
+}
+.logo-origin-item:hover {
+  transform: none !important;
+}
+</style>
+
+
+<style id="pp-step3-typography">
+/* STEP 3 (Refined lighter weights): Clean, airy, thin — Spotify/Apple restraint.
+   Keeps original Space Grotesk + Noto Sans Thai. Builds on Step 1 & Step 2. */
+
+body {
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.75 !important;
+}
+
+/* Hero hierarchy — lighter & cleaner */
+.tag {
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.08em !important;
+}
+header h1 {
+  font-size: clamp(40px, 10.5vw, 68px) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.025em !important;
+  line-height: 1.05 !important;
+}
+header .sub {
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.01em !important;
+}
+header .btn {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.02em !important;
+}
+header .lang-nav a {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.01em !important;
+}
+
+/* Sticky nav — clean & readable */
+.artist-wordmark {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em !important;
+}
+.artist-nav-links a {
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.04em !important;
+}
+@media (max-width: 600px) {
+  .artist-wordmark {
+    font-size: 13px !important;
+    letter-spacing: 0.01em !important;
+  }
+  .artist-nav-links a {
+    font-size: 11px !important;
+    letter-spacing: 0.02em !important;
+  }
+}
+
+/* Section headings & bio — calm regular/medium rhythm */
+section h2 {
+  font-size: 22px !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.015em !important;
+  line-height: 1.3 !important;
+}
+.pp-row .pp-bio-card h3 {
+  font-size: 20px !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.01em !important;
+  line-height: 1.35 !important;
+}
+section p,
+.pp-bio-card p,
+.pp-bio-card li {
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.75 !important;
+}
+.profile-table {
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+}
+.profile-table th {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+}
+.profile-table td {
+  font-size: 13.5px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+}
+
+/* Work bar, filmstrip, follow & footer */
+.pp-work-bar a {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+}
+.pp-work-bar .sub {
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+}
+.pp-filmstrip-head {
+  font-size: 12.5px !important;
+  letter-spacing: 0 !important;
+}
+#ติดตาม .pp-soc:not(#_) span {
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+}
+#ติดตาม .pp-back-top:not(#_) {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.01em !important;
+}
+.pp-creator-note,
+.pp-creator-note p,
+footer {
+  font-size: 12.5px !important;
+  font-weight: 400 !important;
+  line-height: 1.75 !important;
+  letter-spacing: 0 !important;
+}
+</style>
+
+
+<style id="pp-step4-follow-rhythm">
+/* STEP 4: Compact borderless Follow + cleaner lines + varied editorial whitespace rhythm.
+   Builds on Step 1 (60-30-10 color) + Step 2 (no AI FX) + Step 3 (lighter type weights).
+   All page body content, images, gallery layout, guitar-string slider, and scripts remain 100% untouched. */
+
+/* 1) Reduce repetitive borders */
+.artist-nav {
+  border-top: 0 !important;
+  border-bottom: 1px solid rgba(244, 244, 242, 0.1) !important;
+}
+#ผลงาน .pp-latest {
+  border-block: 0 !important;
+}
+.pp-work-bar {
+  border-top: 1px solid rgba(244, 244, 242, 0.1) !important;
+  border-bottom: 0 !important;
+  margin-top: 12px !important;
+}
+.pp-work-bar a {
+  border-right: 0 !important;
+  padding: 14px 8px !important;
+}
+section {
+  border-top: 1px solid rgba(244, 244, 242, 0.1) !important;
+}
+#bio-th .pp-row,
+#bio-en .pp-row {
+  border-block: 1px solid rgba(244, 244, 242, 0.12) !important;
+}
+.pp-creator-note {
+  border-top: 1px solid rgba(244, 244, 242, 0.1) !important;
+}
+
+/* 2) Varied editorial whitespace rhythm (not identical padding on every section) */
+#ผลงาน {
+  padding: 44px 0 64px !important;
+}
+#รูป {
+  padding: 76px 0 84px !important;
+}
+#เกี่ยวกับ {
+  padding: 60px 0 72px !important;
+}
+#ติดตาม {
+  padding: 48px 0 40px !important;
+}
+@media (max-width: 600px) {
+  #ผลงาน { padding: 36px 0 52px !important; }
+  #รูป { padding: 56px 0 64px !important; }
+  #เกี่ยวกับ { padding: 48px 0 56px !important; }
+  #ติดตาม { padding: 40px 0 32px !important; }
+}
+
+/* 3) Compact borderless Follow links (clean horizontal wrap, no per-row lines or boxes) */
+#ติดตาม .pp-social-grid:not(#_) {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 8px 26px !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 4px 0 0 !important;
+  padding: 0 !important;
+  border-top: 0 !important;
+}
+#ติดตาม .pp-soc:not(#_) {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  width: auto !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  padding: 6px 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #f4f4f2 !important;
+  transition: color 0.18s ease !important;
+}
+#ติดตาม .pp-soc:not(#_) svg {
+  width: 16px !important;
+  height: 16px !important;
+  opacity: 0.8 !important;
+}
+#ติดตาม .pp-soc:not(#_) span {
+  font-size: 14.5px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+}
+#ติดตาม .pp-soc:not(#_):hover {
+  color: #ff3b9a !important;
+  transform: none !important;
+  background: transparent !important;
+}
+#ติดตาม .pp-top-wrap {
+  display: flex !important;
+  justify-content: flex-start !important;
+  margin-top: 24px !important;
+}
+#ติดตาม .pp-back-top:not(#_) {
+  padding: 6px 0 !important;
+  color: #a3a39e !important;
+  font-size: 13px !important;
+  letter-spacing: 0.01em !important;
+}
+#ติดตาม .pp-back-top:not(#_):hover {
+  color: #ff3b9a !important;
+}
+@media (max-width: 600px) {
+  #ติดตาม .pp-social-grid:not(#_) {
+    gap: 10px 20px !important;
+  }
+}
+</style>
+
+
+<style id="pp-follow-overlap-fix">
+/* Fix mobile flex:1 1 0 + flex-wrap:nowrap collision from #pp-layout */
+#ติดตาม .pp-social-grid:not(#_):not(#__) {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 12px 32px !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 6px 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+#ติดตาม .pp-soc:not(#_):not(#__) {
+  flex: 0 0 auto !important;
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 9px !important;
+  width: auto !important;
+  max-width: none !important;
+  min-width: max-content !important;
+  min-height: 0 !important;
+  padding: 6px 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  white-space: nowrap !important;
+  color: #f4f4f2 !important;
+}
+#ติดตาม .pp-soc:not(#_):not(#__) svg {
+  width: 17px !important;
+  height: 17px !important;
+  flex: 0 0 17px !important;
+  display: block !important;
+  opacity: 0.85 !important;
+}
+#ติดตาม .pp-soc:not(#_):not(#__) span {
+  flex: 0 0 auto !important;
+  white-space: nowrap !important;
+  font-size: 14.5px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+  line-height: 1.3 !important;
+}
+@media (max-width: 600px) {
+  #ติดตาม .pp-social-grid:not(#_):not(#__) {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, max-content)) !important;
+    gap: 14px 40px !important;
+  }
+}
+</style>
+
+
+<style id="pp-audit-point1-unbox">
+/* AUDIT POINT 1: Remove remaining container/card boxes & pill badges so content flows straight on #080808 */
+
+/* 1) Profile table: drop rounded dark box wrapper */
+.profile-table-wrap {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  margin-top: 12px !important;
+}
+.profile-table th,
+.profile-table td {
+  background: transparent !important;
+  padding-left: 0 !important;
+  border-bottom: 1px solid rgba(244, 244, 242, 0.1) !important;
+}
+
+/* 2) Genre chips (Indie Rap / Pop / Trap Hip-Hop): remove AI pill badges */
+.chips {
+  gap: 0 18px !important;
+  margin-top: 16px !important;
+}
+.chips b {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  font-size: 13.5px !important;
+  font-weight: 400 !important;
+  color: #a3a39e !important;
+}
+.chips b:not(:last-child)::after {
+  content: "·";
+  margin-left: 18px;
+  color: #ff3b9a;
+}
+
+/* 3) Logo origin sketches: remove card boxes & rounded corners */
+.logo-origin-item {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  overflow: visible !important;
+}
+.logo-origin-item img {
+  border-radius: 0 !important;
+}
+.logo-origin-item span {
+  padding: 8px 0 0 !important;
+  text-align: left !important;
+  color: #a3a39e !important;
+}
+
+/* 4) Filmstrip thumbnails: match sharp magazine gallery (no rounded card borders) */
+.pp-filmstrip img {
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+
+/* 5) Bio booklet slides: clean open canvas (remove vertical card divider feel) */
+.pp-row .pp-bio-card {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 24px 28px 24px 0 !important;
+}
+.pp-row .pp-photo {
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+.pp-creator-note {
+  background: transparent !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  border-bottom: 0 !important;
+  border-radius: 0 !important;
+  padding: 20px 0 8px !important;
+}
+</style>
+
+
+<style id="pp-audit-point2-asymmetry">
+/* AUDIT POINT 2: Deliberate editorial asymmetry (break dead-center template stack)
+   All page body content, images, gallery, guitar-string slider, and scripts remain 100% untouched. */
+
+/* 1) Hero text block shifts to crisp left-edge axis */
+header {
+  text-align: left !important;
+  padding-bottom: 52px !important;
+}
+header .tag {
+  margin-bottom: 6px !important;
+}
+header h1 {
+  justify-content: flex-start !important;
+  margin: 4px 0 8px !important;
+}
+header .sub {
+  margin: 0 0 22px 0 !important;
+  max-width: none !important;
+}
+header .btn:not(#_) {
+  padding-left: 0 !important;
+  padding-right: 18px !important;
+}
+header .lang-nav {
+  justify-content: flex-start !important;
+  gap: 18px !important;
+  margin-top: 10px !important;
+}
+header .lang-nav a:not(#_) {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* 2) Work bar under YouTube: crisp left-aligned instead of centered boxes */
+.pp-work-bar a {
+  align-items: flex-start !important;
+  text-align: left !important;
+  padding: 14px 12px 14px 0 !important;
+}
+
+/* 3) Footer follows the same confident left-edge editorial axis */
+footer {
+  text-align: left !important;
+}
+.pp-creator-note {
+  margin: 0 0 18px 0 !important;
+  max-width: 620px !important;
+  text-align: left !important;
+}
+</style>
+
+
+<style id="pp-audit-point3-rhythm">
+/* AUDIT POINT 3: Intentional heading-to-content & section spacing cadence (not uniform everywhere) */
+
+#ผลงาน h2 {
+  margin-bottom: 16px !important;
+}
+#รูป h2 {
+  margin-bottom: 28px !important;
+}
+#bio-th h2 {
+  margin-bottom: 18px !important;
+}
+#bio-en {
+  margin-top: 56px !important;
+  padding-top: 40px !important;
+  border-top: 1px solid rgba(244, 244, 242, 0.1) !important;
+}
+#bio-en h2 {
+  margin-bottom: 14px !important;
+}
+#ติดตาม h2 {
+  margin-bottom: 14px !important;
+}
+footer {
+  padding-top: 52px !important;
+  padding-bottom: 48px !important;
+  border-top: 0 !important;
+}
+@media (max-width: 600px) {
+  #รูป h2 { margin-bottom: 22px !important; }
+  #bio-en { margin-top: 44px !important; padding-top: 32px !important; }
+  footer { padding-top: 40px !important; padding-bottom: 40px !important; }
+}
+</style>
+
+
+<style id="pp-audit-point4-micro">
+/* AUDIT POINT 4: Tactile, weighted micro-interactions (no glow, no bounce).
+   Preserves prefers-reduced-motion & guitar-string pluck. */
+
+/* Smooth mechanical curve on all interactive text links & buttons */
+header .btn:not(#_),
+header .lang-nav a:not(#_),
+.artist-nav-links a,
+.pp-work-bar a,
+#ติดตาม .pp-soc:not(#_):not(#__),
+#ติดตาม .pp-back-top:not(#_),
+.pp-pager button {
+  transition:
+    color 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.2s ease,
+    transform 0.16s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+}
+
+/* Tactile press feedback (feels physical on both desktop & mobile tap) */
+header .btn:not(#_):active,
+header .lang-nav a:not(#_):active,
+.artist-nav-links a:active,
+.pp-work-bar a:active,
+#ติดตาม .pp-soc:not(#_):not(#__):active,
+#ติดตาม .pp-back-top:not(#_):active,
+.pp-pager button:not(:disabled):active {
+  transform: translateY(1px) scale(0.985) !important;
+  opacity: 0.72 !important;
+}
+
+/* Subtle sliding hairline underline on Hero CTA & language links */
+header .btn:not(#_),
+header .lang-nav a:not(#_) {
+  position: relative !important;
+}
+header .btn:not(#_)::after,
+header .lang-nav a:not(#_)::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 2px !important;
+  height: 1px !important;
+  background: #ff3b9a !important;
+  transform: scaleX(0) !important;
+  transform-origin: left !important;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+header .btn:not(#_):hover::after,
+header .btn:not(#_):focus-visible::after,
+header .lang-nav a:not(#_):hover::after,
+header .lang-nav a:not(#_):focus-visible::after {
+  transform: scaleX(1) !important;
+}
+
+/* Subtle tactile hover/tap on gallery & filmstrip photos */
+#รูป .grid img,
+.pp-filmstrip img {
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.25s ease !important;
+}
+#รูป .grid img:active,
+.pp-filmstrip img:active {
+  transform: scale(0.988) !important;
+  opacity: 0.86 !important;
+}
+@media (hover: hover) and (pointer: fine) {
+  #รูป .grid img:hover,
+  .pp-filmstrip img:hover {
+    transform: scale(1.015) !important;
+    opacity: 0.92 !important;
+  }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  header .btn:not(#_)::after,
+  header .lang-nav a:not(#_)::after,
+  header .btn:not(#_),
+  header .lang-nav a:not(#_),
+  .artist-nav-links a,
+  .pp-work-bar a,
+  #ติดตาม .pp-soc:not(#_):not(#__),
+  #ติดตาม .pp-back-top:not(#_),
+  .pp-pager button,
+  #รูป .grid img,
+  .pp-filmstrip img {
+    transition: none !important;
+  }
+}
+</style>
+
+
+<style id="pp-micro-plus">
+/* Refined Micro-Interactions: silky hairline underlines, gentle image lift, tactile tap response.
+   No glow, no bounce, no clutter. Respects prefers-reduced-motion. */
+
+/* 1) Hairline pink underline sweep on work bar, follow links, and back-to-top */
+.pp-work-bar a,
+#ติดตาม .pp-soc:not(#_):not(#__),
+#ติดตาม .pp-back-top:not(#_) {
+  position: relative !important;
+}
+.pp-work-bar a::after,
+#ติดตาม .pp-soc:not(#_):not(#__)::after,
+#ติดตาม .pp-back-top:not(#_)::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  height: 1px !important;
+  background: #ff3b9a !important;
+  transform: scaleX(0) !important;
+  transform-origin: left !important;
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+.pp-work-bar a:hover::after,
+.pp-work-bar a:focus-visible::after,
+#ติดตาม .pp-soc:not(#_):not(#__):hover::after,
+#ติดตาม .pp-soc:not(#_):not(#__):focus-visible::after,
+#ติดตาม .pp-back-top:not(#_):hover::after,
+#ติดตาม .pp-back-top:not(#_):focus-visible::after {
+  transform: scaleX(1) !important;
+}
+
+/* 2) Smooth icon slide on Follow hover */
+#ติดตาม .pp-soc:not(#_):not(#__) svg {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease !important;
+}
+#ติดตาม .pp-soc:not(#_):not(#__):hover svg {
+  transform: translateX(2px) !important;
+  opacity: 1 !important;
+}
+
+/* 3) Silky image focus across hero portrait, gallery, filmstrip & logo sketches */
+header .hero-img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease !important;
+}
+@media (hover: hover) and (pointer: fine) {
+  header .hero-img:hover {
+    transform: scale(1.018) !important;
+  }
+  #รูป .grid img:hover,
+  .pp-filmstrip img:hover {
+    transform: scale(1.022) !important;
+    filter: contrast(1.04) !important;
+    opacity: 0.96 !important;
+  }
+  .logo-origin-item img:hover {
+    transform: scale(1.025) !important;
+    filter: brightness(1.04) !important;
+  }
+}
+.logo-origin-item img {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease !important;
+}
+
+/* 4) Subtle arrow drift on back-to-top & pager buttons */
+.pp-pager button:not(:disabled) {
+  transition: color 0.25s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease !important;
+}
+@media (hover: hover) and (pointer: fine) {
+  .pp-pager button:first-child:not(:disabled):hover {
+    transform: translateX(-2px) !important;
+    color: #ff3b9a !important;
+  }
+  .pp-pager button:last-child:not(:disabled):hover {
+    transform: translateX(2px) !important;
+    color: #ff3b9a !important;
+  }
+}
+
+/* 5) Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .pp-work-bar a::after,
+  #ติดตาม .pp-soc:not(#_):not(#__)::after,
+  #ติดตาม .pp-back-top:not(#_)::after,
+  #ติดตาม .pp-soc:not(#_):not(#__) svg,
+  header .hero-img,
+  .logo-origin-item img,
+  .pp-pager button {
+    transition: none !important;
+  }
+}
+</style>
+
 </head>
 <body id="top">
 <div class="wrap">
