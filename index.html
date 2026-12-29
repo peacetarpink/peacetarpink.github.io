@@ -21,15 +21,13 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="Peacetar Pink (พีสต้าร์พิ้ง)">
 <meta property="og:image" content="https://peacetarpink.github.io/peacetar-pink-hero.jpg">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="512">
-<meta property="og:image:height" content="512">
-<meta property="og:image:alt" content="Peacetar Pink (พีสต้าร์พิ้ง / พีสต้าพิ้ง / peacetarpink) ภาพหลักศิลปิน">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Peacetar Pink (พีสต้าร์พิ้ง) ภาพหลักศิลปิน">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Peacetar Pink (พีสต้าพิ้ง / พีสต้าร์พิ้ง) | Official Artist Website">
 <meta name="twitter:description" content="Peacetar Pink (พีสต้าร์พิ้ง / พีสต้าพิ้ง) ศิลปินอิสระจากบึงกาฬ ผู้ดูแลกระบวนการทำเพลงเองทั้งหมด รวมประวัติและผลงานเพลงทางการ">
 <meta name="twitter:image" content="https://peacetarpink.github.io/peacetar-pink-hero.jpg">
-<meta name="twitter:image:alt" content="Peacetar Pink พีสต้าร์พิ้ง พีสต้าพิ้ง — โลโก้ทางการ">
+<meta name="twitter:image:alt" content="Peacetar Pink (พีสต้าร์พิ้ง) ภาพศิลปิน">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
@@ -303,7 +301,7 @@ section ul{padding-left:22px;line-height:1.8}
       "@type": "MusicRecording",
       "@id": "https://peacetarpink.github.io/#song-phisuea",
       "name": "ผีเสื้อตัวอ้วน",
-      "alternateName": "Phisuea Tua Uan",
+      "alternateName": "The Chubby Butterfly (Phisuea Tua Uan)",
       "inLanguage": "th",
       "genre": [
         "Indie Rap",
@@ -318,7 +316,7 @@ section ul{padding-left:22px;line-height:1.8}
     {
       "@type": "MusicRecording",
       "@id": "https://peacetarpink.github.io/#song-yai",
-      "name": "ยาย",
+      "name": "ยาย (Demo)",
       "alternateName": "Yai",
       "inLanguage": "th",
       "genre": [
@@ -1682,29 +1680,130 @@ header .tag{position:relative}
 </style>
 <meta name="robots" content="index, follow, max-image-preview:large">
 
-<style id="pp-vinyl-glow-style">
-@keyframes ppVinylSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-.pp-vinyl{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:radial-gradient(circle at center,#15101a 0 36%,rgba(255,111,181,0.28) 38% 41%,#120d17 42% 62%,#24182b 64% 66%,#0e0a12 68% 100%);border:1.5px solid rgba(244,236,246,0.22);box-shadow:0 0 12px rgba(255,111,181,0.22);text-decoration:none;cursor:pointer;flex:none;animation:ppVinylSpin 6s linear infinite;transition:transform .2s ease,border-color .2s ease}
-.pp-vinyl:hover{border-color:var(--pink);box-shadow:0 0 16px rgba(255,111,181,0.45)}
-.pp-vinyl.paused{animation-play-state:paused;opacity:.75}
-.pp-vinyl img{display:block;width:48%;height:48%;object-fit:contain;pointer-events:none}
-section h2{display:inline-flex!important;align-items:center!important;gap:6px!important;line-height:1.25!important;padding-bottom:8px!important}
-.pp-vinyl-head{width:22px;height:22px;margin:0!important;flex:none;border-width:1px;box-shadow:0 0 8px rgba(255,111,181,0.22);transform-origin:center center}
-.pp-vinyl-head img{display:block;width:60%;height:60%;margin:auto;object-fit:contain;object-position:center center}
-.pp-vinyl-fab{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:58px;height:58px;z-index:85;background-color:rgba(21,16,26,0.92);backdrop-filter:blur(6px);transform-origin:center center}
-.pp-vinyl-fab img{display:block;width:52%;height:52%;margin:auto;object-fit:contain;object-position:center center}
-@media(min-width:768px){section h2{gap:7px!important}.pp-vinyl-head{width:23px;height:23px;margin:0!important}.pp-vinyl-fab{width:62px;height:62px;right:22px;bottom:22px}}
-@media(prefers-reduced-motion:reduce){.pp-vinyl{animation:none}}
+<style id="pp-flat-hero-btns">
+header .btn:not(#_) {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #f4f4f2 !important;
+  padding: 10px 14px !important;
+  letter-spacing: 0.14em !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+}
+header .btn:not(#_)::before {
+  display: none !important;
+  content: none !important;
+}
+header .btn:not(#_):hover {
+  background: transparent !important;
+  border: 0 !important;
+  color: #ff3b9a !important;
+  box-shadow: none !important;
+}
+header .lang-nav a:not(#_) {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #a8a8a8 !important;
+  padding: 8px 10px !important;
+  letter-spacing: 0.06em !important;
+}
+header .lang-nav a:not(#_):hover {
+  background: transparent !important;
+  border: 0 !important;
+  color: #f4f4f2 !important;
+}
+</style>
+
+<style id="pp-follow-editorial">
+#ติดตาม .pp-social-grid:not(#_) {
+  display: flex !important;
+  flex-direction: column !important;
+  grid-template-columns: none !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  width: 100% !important;
+  max-width: 560px !important;
+  margin: 8px auto 0 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-sizing: border-box !important;
+}
+#ติดตาม .pp-soc:not(#_) {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 16px !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  padding: 18px 8px !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+  color: #f4f4f2 !important;
+  text-decoration: none !important;
+  transition: color .2s ease, border-color .2s ease !important;
+}
+#ติดตาม .pp-soc:not(#_)::after,
+#ติดตาม .pp-soc:not(#_)::before {
+  content: none !important;
+  display: none !important;
+}
+#ติดตาม .pp-soc:not(#_) svg {
+  width: 20px !important;
+  height: 20px !important;
+  flex: none !important;
+  opacity: 0.9 !important;
+}
+#ติดตาม .pp-soc:not(#_) span {
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: inherit !important;
+  white-space: nowrap !important;
+}
+#ติดตาม .pp-soc:not(#_):hover {
+  color: #ff3b9a !important;
+  border-bottom-color: rgba(255, 59, 154, 0.45) !important;
+  background: transparent !important;
+}
+#ติดตาม .pp-top-wrap {
+  margin-top: 28px !important;
+}
+#ติดตาม .pp-back-top:not(#_) {
+  display: inline-block !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 10px 6px !important;
+  color: rgba(244, 244, 242, 0.72) !important;
+  font-size: 13px !important;
+  letter-spacing: 0.08em !important;
+}
+#ติดตาม .pp-back-top:not(#_):hover {
+  background: transparent !important;
+  border: 0 !important;
+  color: #ff3b9a !important;
+}
 </style>
 </head>
 <body id="top">
 <div class="wrap">
   <header>
-    <img class="hero-img" alt="Peacetar Pink (พีสต้าร์พิ้ง / พีสต้าพิ้ง / peacetarpink) ภาพหลักศิลปินอิสระ" src="peacetar-pink-hero.jpg">
+    <img class="hero-img" alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพหลักศิลปินอิสระ" src="peacetar-pink-hero.jpg">
     <div class="tag">OFFICIAL MUSIC</div>
     <h1>Peacetar <span>Pink</span></h1>
     <p class="sub" style="margin-top:-6px;margin-bottom:24px">(พีสต้าร์พิ้ง)</p>
-    <a class="btn" href="#ผลงาน">ฟังผลงาน</a>
+    <a class="btn" href="#ผลงาน"><svg viewBox="0 0 12 14" width="9" height="11" fill="currentColor" aria-hidden="true" style="display:inline-block;margin-right:10px;vertical-align:middle;flex:none"><path d="M1 1l10 6-10 6V1z"/></svg>ฟังผลงาน</a>
 
     <nav class="lang-nav" aria-label="เลือกภาษา / Language"><a href="#bio-th">ภาษาไทย</a><a href="#bio-en">English</a></nav>
   </header>
@@ -1721,7 +1820,7 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
   </nav>
 
   <section id="ผลงาน">
-    <h2>ผลงาน<span class="pp-vinyl pp-vinyl-head" role="button" tabindex="0" aria-label="แผ่นเสียงโลโก้ Peacetar Pink" title="แตะเพื่อหยุด/หมุน"><img src="peacetar-pink-watermark.png" alt=""></span></h2>
+    <h2>ผลงาน</h2>
 <div class="pp-latest" style="aspect-ratio:16/9;margin:0 0 20px;background:#000;border-block:1px solid #372b3d"><iframe src="https://www.youtube.com/embed/videoseries?list=UUShRJjfJ2hKYHjHPojlW-BQ" title="เพลงล่าสุดจาก Peacetar Pink" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="display:block;width:100%;height:100%;border:0"></iframe></div>
     <nav class="pp-work-bar" aria-label="ลิงก์ผลงานและร้านค้า">
       <a href="https://ffm.bio/m8bkawx" target="_blank" rel="noopener"><span>ทุกแพลตฟอร์ม</span><span class="sub">ffm.bio</span></a>
@@ -1731,105 +1830,105 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
   </section>
 
   <section id="รูป">
-    <h2>รูปภาพ<span class="pp-vinyl pp-vinyl-head" role="button" tabindex="0" aria-label="แผ่นเสียงโลโก้ Peacetar Pink" title="แตะเพื่อหยุด/หมุน"><img src="peacetar-pink-watermark.png" alt=""></span></h2>
+    <h2>รูปภาพ</h2>
     <div class="grid">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 1" src="peacetar-pink-01.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 2" src="peacetar-pink-02.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 3" src="peacetar-pink-03.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 4" src="peacetar-pink-04.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 5" src="peacetar-pink-05.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 6" src="peacetar-pink-06.jpg">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 1" src="peacetar-pink-01.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 2" src="peacetar-pink-02.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 3" src="peacetar-pink-03.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 4" src="peacetar-pink-04.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 5" src="peacetar-pink-05.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 6" src="peacetar-pink-06.jpg" loading="lazy">
     
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 7" src="peacetar-pink-07.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 8" src="peacetar-pink-08.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 9" src="peacetar-pink-09.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 10" src="peacetar-pink-10.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 11" src="peacetar-pink-11.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 12" src="peacetar-pink-12.jpg">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 7" src="peacetar-pink-07.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 8" src="peacetar-pink-08.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 9" src="peacetar-pink-09.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 10" src="peacetar-pink-10.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 11" src="peacetar-pink-11.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 12" src="peacetar-pink-12.jpg" loading="lazy">
     
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 13" src="peacetar-pink-13.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 14" src="peacetar-pink-14.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 15" src="peacetar-pink-15.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 16" src="peacetar-pink-16.jpg">
-      <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 17" src="peacetar-pink-17.jpg">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 13" src="peacetar-pink-13.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 14" src="peacetar-pink-14.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 15" src="peacetar-pink-15.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 16" src="peacetar-pink-16.jpg" loading="lazy">
+      <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 17" src="peacetar-pink-17.jpg" loading="lazy">
     </div>
     <div class="pp-filmstrip-wrap" aria-label="คลังภาพเพิ่มเติม">
-      <div class="pp-filmstrip-head"><span>ARCHIVE · ปัดซ้าย-ขวาดูเพิ่ม</span><span>18 – 70 (53 รูป)</span></div>
+      <div class="pp-filmstrip-head"><span>ปัดดูรูปเพิ่ม</span><span>18 – 70 (53 รูป)</span></div>
       <div class="pp-filmstrip">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink หมวกแก๊ป" src="peacetar-pink-18.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ใส่แว่น" src="peacetar-pink-19.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink เสื้อดำ" src="peacetar-pink-20.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink พอร์ตเทรต" src="peacetar-pink-21.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink เสื้อขาว" src="peacetar-pink-22.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink คาเฟ่" src="peacetar-pink-23.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink เสื้อดำคาเฟ่" src="peacetar-pink-24.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ริมทางเย็น" src="peacetar-pink-25.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink เสื้อลายดำ" src="peacetar-pink-26.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ยิ้มเสื้อขาว" src="peacetar-pink-27.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink เล่นกีตาร์โปร่ง" src="peacetar-pink-28.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ถือกับกีตาร์" src="peacetar-pink-29.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink แจ็คเก็ตเขียว" src="peacetar-pink-30.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink เสื้อ I AM HERE" src="peacetar-pink-31.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 32" src="peacetar-pink-32.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 33" src="peacetar-pink-33.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 34" src="peacetar-pink-34.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 35" src="peacetar-pink-35.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 36" src="peacetar-pink-36.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 37" src="peacetar-pink-37.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 38" src="peacetar-pink-38.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 39" src="peacetar-pink-39.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 40" src="peacetar-pink-40.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 41" src="peacetar-pink-41.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 42" src="peacetar-pink-42.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 43" src="peacetar-pink-43.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 44" src="peacetar-pink-44.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 45" src="peacetar-pink-45.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 46" src="peacetar-pink-46.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 47" src="peacetar-pink-47.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 48" src="peacetar-pink-48.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 49" src="peacetar-pink-49.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 50" src="peacetar-pink-50.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 51" src="peacetar-pink-51.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 52" src="peacetar-pink-52.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 53" src="peacetar-pink-53.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 54" src="peacetar-pink-54.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 55" src="peacetar-pink-55.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 56" src="peacetar-pink-56.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 57" src="peacetar-pink-57.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 58" src="peacetar-pink-58.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 59" src="peacetar-pink-59.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 60" src="peacetar-pink-60.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 61" src="peacetar-pink-61.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 62" src="peacetar-pink-62.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 63" src="peacetar-pink-63.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 64" src="peacetar-pink-64.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 65" src="peacetar-pink-65.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 66" src="peacetar-pink-66.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 67" src="peacetar-pink-67.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 68" src="peacetar-pink-68.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ภาพที่ 69" src="peacetar-pink-69.jpg" loading="lazy">
-        <img alt="Peacetar Pink พีสต้าร์พิ้ง (พีสต้าพิ้ง) peacetarpink ชูสองนิ้วเสื้อ I AM HERE" src="peacetar-pink-70.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) หมวกแก๊ป" src="peacetar-pink-18.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ใส่แว่น" src="peacetar-pink-19.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) เสื้อดำ" src="peacetar-pink-20.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) พอร์ตเทรต" src="peacetar-pink-21.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) เสื้อขาว" src="peacetar-pink-22.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) คาเฟ่" src="peacetar-pink-23.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) เสื้อดำคาเฟ่" src="peacetar-pink-24.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ริมทางเย็น" src="peacetar-pink-25.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) เสื้อลายดำ" src="peacetar-pink-26.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ยิ้มเสื้อขาว" src="peacetar-pink-27.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) เล่นกีตาร์โปร่ง" src="peacetar-pink-28.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ถือกับกีตาร์" src="peacetar-pink-29.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) แจ็คเก็ตเขียว" src="peacetar-pink-30.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) เสื้อ I AM HERE" src="peacetar-pink-31.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 32" src="peacetar-pink-32.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 33" src="peacetar-pink-33.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 34" src="peacetar-pink-34.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 35" src="peacetar-pink-35.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 36" src="peacetar-pink-36.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 37" src="peacetar-pink-37.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 38" src="peacetar-pink-38.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 39" src="peacetar-pink-39.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 40" src="peacetar-pink-40.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 41" src="peacetar-pink-41.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 42" src="peacetar-pink-42.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 43" src="peacetar-pink-43.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 44" src="peacetar-pink-44.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 45" src="peacetar-pink-45.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 46" src="peacetar-pink-46.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 47" src="peacetar-pink-47.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 48" src="peacetar-pink-48.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 49" src="peacetar-pink-49.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 50" src="peacetar-pink-50.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 51" src="peacetar-pink-51.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 52" src="peacetar-pink-52.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 53" src="peacetar-pink-53.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 54" src="peacetar-pink-54.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 55" src="peacetar-pink-55.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 56" src="peacetar-pink-56.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 57" src="peacetar-pink-57.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 58" src="peacetar-pink-58.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 59" src="peacetar-pink-59.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 60" src="peacetar-pink-60.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 61" src="peacetar-pink-61.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 62" src="peacetar-pink-62.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 63" src="peacetar-pink-63.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 64" src="peacetar-pink-64.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 65" src="peacetar-pink-65.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 66" src="peacetar-pink-66.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 67" src="peacetar-pink-67.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 68" src="peacetar-pink-68.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ภาพที่ 69" src="peacetar-pink-69.jpg" loading="lazy">
+        <img alt="Peacetar Pink (พีสต้าร์พิ้ง) ชูสองนิ้วเสื้อ I AM HERE" src="peacetar-pink-70.jpg" loading="lazy">
       </div>
     </div>
   </section>
 
   <section id="เกี่ยวกับ">
     <div id="bio-th">
-      <h2>ประวัติศิลปิน<span class="pp-vinyl pp-vinyl-head" role="button" tabindex="0" aria-label="แผ่นเสียงโลโก้ Peacetar Pink" title="แตะเพื่อหยุด/หมุน"><img src="peacetar-pink-watermark.png" alt=""></span></h2>
-      <div class="pp-bio-card pp-card-light">
+      <h2>ประวัติศิลปิน</h2>
+      <div class="pp-bio-card">
       <h3>Peacetar Pink (พีสต้าร์พิ้ง)</h3>
       <p><strong>Peacetar Pink (พีสต้าร์พิ้ง)</strong> มีชื่อจริงว่า พิชิตชัย สมอาสา เกิดวันที่ 1 พฤศจิกายน พ.ศ. 2542 ที่จังหวัดบึงกาฬ ประเทศไทย มีส่วนสูง 166 เซนติเมตร</p>
 
       
       </div>
-      <div class="pp-bio-card pp-card-rail">
+      <div class="pp-bio-card">
       <h3>ประวัติและจุดเริ่มต้น</h3>
       <p>เริ่มสนใจศิลปะตั้งแต่วัยเด็ก โดยเริ่มจากการวาดภาพ และเคยมีความฝันอยากเป็นนักวาดภาพ ก่อนจะเริ่มสนใจดนตรีผ่านการฝึกเล่นกีตาร์โปร่งด้วยตนเอง หลังจากนั้นได้ฝึกเล่นกีตาร์ไฟฟ้า และเรียนรู้การเล่นเครื่องดนตรีอื่น ๆ เพิ่มเติม ได้แก่ เบส กลอง เปียโน คีย์บอร์ด และขลุ่ย รวมถึงเครื่องดนตรีพื้นบ้านอย่างกลองลำมะนา</p>
-      <p>ในช่วงหนึ่งเคยมีประสบการณ์เล่นดนตรีพื้นบ้านกับวงดนตรีโรงเรียนในตำแหน่งมือเบส รวมถึงเคยเล่นดนตรีโฟคที่ร้านอาหารหนึ่งครั้งในช่วงเวลาสั้นๆ และเข้าร่วมประกวดร้องเพลงหนึ่งครั้งแต่แพ้</p>
+      <p>ในช่วงหนึ่งเคยมีประสบการณ์เล่นดนตรีพื้นบ้านกับวงดนตรีโรงเรียนในตำแหน่งมือเบส รวมถึงเคยเล่นดนตรีโฟคที่ร้านอาหารหนึ่งครั้งในช่วงเวลาสั้น ๆ และเข้าร่วมประกวดร้องเพลงหนึ่งครั้งแต่แพ้</p>
 
       
       </div>
-      <div class="pp-bio-card pp-card-blush">
+      <div class="pp-bio-card">
       <h3>เส้นทางการทำเพลง</h3>
       <p>พีสต้าร์พิ้งเป็นคนรักความสงบและช่างจินตนาการ แต่ชอบเล่าเรื่องราวความรักและความอกหักที่ผ่านมาให้เพื่อนหรือน้องฟัง ซึ่งบางครั้งเพื่อนก็ไม่ค่อยอยากฟัง จึงกลายเป็นจุดประกายให้หยิบเรื่องราวเหล่านั้นมาแต่งและเล่าผ่านบทเพลงแทน ควบคู่กับความตั้งใจที่อยากสร้างเส้นทางและชีวิตของตัวเองให้มั่นคงขึ้น</p>
       <p>เริ่มฝึกแต่งเพลงและร้องเพลงเมื่ออายุประมาณ 17 ปี โดยเพลงแรกที่แต่งขึ้นยังไม่ได้เผยแพร่ต่อสาธารณะ</p>
@@ -1839,70 +1938,65 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
 
       
       </div>
-      <div class="pp-bio-card pp-card-frame">
+      <div class="pp-bio-card">
       <h3>แนวเพลงและกระบวนการสร้างสรรค์</h3>
       <p>แนวเพลงหลักของ Peacetar Pink ได้แก่ <strong>Indie Rap, Pop และ Trap Hip-Hop</strong> โดยเนื้อหาเพลงส่วนใหญ่มาจากเรื่องราวและประสบการณ์จริงที่พบเจอในชีวิต โดยเฉพาะเรื่องความรักและความรู้สึกส่วนตัว</p>
-      <p>การสร้างสรรค์ผลงานเริ่มต้นจากการเล่นกีตาร์ ก่อนนำไปพัฒนาเป็นทำนอง เมโลดี้ และเนื้อร้อง โดยมีแนวทางการทำงานที่ต้องการผลิตผลงานด้วยตนเอง ไม่ใช้ผู้ร่วมแต่งเพลงหรือผู้ผลิตเพลงให้</p>
+      <p>การสร้างสรรค์ผลงานเริ่มต้นจากการเล่นกีตาร์ ก่อนนำไปพัฒนาเป็นทำนอง เมโลดี้ และเนื้อร้อง</p>
       <p>รับผิดชอบกระบวนการผลิตเพลงด้วยตนเองทั้งหมด ตั้งแต่การแต่งเนื้อร้อง การสร้างทำนองและเมโลดี้ การเรียบเรียงดนตรี การทำบีต การบันทึกเสียง การมิกซ์ ไปจนถึงการมาสเตอริง โดยใช้ห้องนอนเป็นพื้นที่ทำงานและไม่ได้เข้าใช้บริการห้องบันทึกเสียงภายนอก</p>
       <div class="chips"><b>Indie Rap</b><b>Pop</b><b>Trap Hip-Hop</b></div>
 
       
       </div>
-      <div class="pp-bio-card pp-card-accent">
+      <div class="pp-bio-card">
       <h3>ที่มาของชื่อ Peacetar Pink</h3>
       <p>ชื่อ Peacetar Pink เกิดจากการนำคำที่เกี่ยวข้องกับสิ่งที่ต้องการ ตัวตน และสิ่งที่ชื่นชอบมารวมกัน</p>
       <ul>
         <li><strong>Peace</strong> หมายถึง ความสงบ เป็นสิ่งที่ต้องการ</li>
-        <li><strong>Tar</strong> มาจากชื่อเล่นที่มีที่มาจากคำว่ากีตาร์ ซึ่งเป็นเครื่องดนตรีที่ชื่นชอบและเป็นส่วนหนึ่งของตัวตน</li>
+        <li><strong>Tar</strong> มาจากชื่อเล่น "ต้าร์" ซึ่งมาจากคำว่ากีตาร์ เครื่องดนตรีที่ชื่นชอบและเป็นส่วนหนึ่งของตัวตน</li>
         <li><strong>Pink</strong> มาจากสีชมพู ซึ่งเป็นสีที่ชื่นชอบ</li>
       </ul>
       <p>ทั้งสามส่วนจึงถูกนำมารวมกันเป็นชื่อ Peacetar Pink</p>
 
       
       </div>
-      <div class="pp-bio-card pp-card-studio">
-      <h3>ที่มาของการออกแบบโลโก้ Peacetar Pink</h3>
+      <div class="pp-bio-card">
+      <h3>ที่มาของโลโก้ Peacetar Pink</h3>
+      <p>โลโก้ของ Peacetar Pink ได้แรงบันดาลใจจากปิ๊กกีตาร์ทรงหนาขนาดเล็กที่ใช้เล่นประจำ ผสานกับตัว T จากชื่อ "ต้าร์" ที่ผ่าเฉียงแยกเป็นสีชมพูและสีขาวบนพื้นหลังสีดำ ซึ่งเป็น 3 สีหลักที่ตัดกันลงตัว ปิดท้ายด้วยจุด 2 จุดสีชมพูและขาวที่เป็นความคุ้นเคยเวลาพิมพ์ข้อความติดตัวมาตั้งแต่ช่วงเริ่มหัดเล่นดนตรี</p>
       <p>ภาพบนกระดาษสองภาพแรกเป็นจุดเริ่มต้นของการวาดออกแบบโลโก้ของต้าเอง ก่อนนำไปวาดในแอปวาดรูป</p>
       <div class="logo-origin-grid">
         <div class="logo-origin-item">
           <img alt="Peacetar Pink จุดเริ่มต้นของการวาดออกแบบโลโก้ของต้าเอง (สเก็ตช์บนกระดาษ 1) (พีสต้าพิ้ง)" src="peacetar-pink-logo-sketch-01.jpg">
-          <span>จุดเริ่มต้นของการวาดออกแบบโลโก้ของต้าเอง</span>
+          <span>ลายร่างแผ่นที่ 1</span>
         </div>
         <div class="logo-origin-item">
           <img alt="Peacetar Pink จุดเริ่มต้นของการวาดออกแบบโลโก้ของต้าเอง (สเก็ตช์บนกระดาษ 2) (พีสต้าพิ้ง)" src="peacetar-pink-logo-sketch-02.jpg">
-          <span>จุดเริ่มต้นของการวาดออกแบบโลโก้ของต้าเอง</span>
+          <span>ลายร่างแผ่นที่ 2</span>
         </div>
         <div class="logo-origin-item">
-          <img alt="โลโก้ Peacetar Pink พีสต้าร์พิ้ง พีสต้าพิ้ง" src="peacetar-pink-logo.jpg">
+          <img alt="โลโก้ Peacetar Pink (พีสต้าร์พิ้ง)" src="peacetar-pink-logo.jpg">
           <span>โลโก้ Peacetar Pink</span>
         </div>
       </div>
 
       
       </div>
-      <div class="pp-bio-card pp-card-light">
+      <div class="pp-bio-card">
       <h3>แนวคิดการทำเพลงและการมิกซ์เสียง</h3>
-      <p>ในการทำเพลงและมิกซ์เสียง พีสต้าร์พิ้งชอบทดลองและปรับแต่งตามความรู้สึกของตัวเอง แม้บางรายละเอียดคนฟังอาจจะไม่ทันได้สังเกตเห็นก็ตาม อย่างเวลาใส่ Compressor มักจะเรียงหลายตัวต่อกัน โดยกลุ่มแรกๆ ไม่ได้กดเพื่อบีบเสียง แต่อยากให้ได้แค่คาแรกเตอร์และโทนเสียงของปลั๊กอินตัวนั้นติดมา แล้วค่อยไปคอมเพรสจริงที่ตัวหลังสุด รวมถึงชอบใช้เทคนิค Parallel ช่วยเพิ่มน้ำหนักย่านต่ำให้เสียงร้อง และในบางเพลงก็ใช้ Reverb สองตัวแยกบนเสียงร้อง กีตาร์ และซินธ์เบลล์แล้วแพนคนละฝั่งเพื่อสร้างมิติเสียง</p>
-      <p>ส่วนเรื่องแหล่งกำเนิดเสียงอย่าง Kick หรือ Snare พีสต้าร์พิ้งให้ความสำคัญกับซอร์สตั้งต้น โดยเลือกใช้ปลั๊กอินซินธิไซเซอร์ (Synthesizer) หรือปลั๊กอินอย่าง UJAM แล้วนำมาปรับแต่งและปั้น EQ ต่อเอง เพื่อให้ได้ซาวด์ที่เข้ากับเพลงนั้นๆ</p>
-      <p>ขณะเดียวกัน พีสต้าร์พิ้งก็ยังชอบความเรียบง่ายและเป็นธรรมชาติของเสียงกีตาร์โปร่งกับเสียงร้องสดๆ สำหรับเพลงของตัวเองจึงเลือกที่จะไม่ใช้ Auto-Tune เลย เพราะรู้สึกว่าคาแรกเตอร์ของมันยังไม่ค่อยเข้ากับเนื้อเสียงและวิธีการร้องของตัวเองเท่าไหร่ ส่วนเครื่องดนตรีคู่ใจจะชอบกีตาร์ Fender โดยเฉพาะกีตาร์โปร่งที่บางรุ่นคอเรียวบางจับง่าย</p>
+      <p>ในการทำเพลงและมิกซ์เสียง พีสต้าร์พิ้งชอบทดลองและปรับแต่งตามความรู้สึกของตัวเอง แม้บางรายละเอียดคนฟังอาจจะไม่ทันได้สังเกตเห็นก็ตาม อย่างเวลาใส่ Compressor มักจะเรียงหลายตัวต่อกัน โดยกลุ่มแรก ๆ ไม่ได้กดเพื่อบีบเสียง แต่อยากให้ได้แค่คาแรกเตอร์และโทนเสียงของปลั๊กอินตัวนั้นติดมา แล้วค่อยไปคอมเพรสจริงที่ตัวหลังสุด รวมถึงชอบใช้เทคนิค Parallel ช่วยเพิ่มน้ำหนักย่านต่ำให้เสียงร้อง และในบางเพลงก็ใช้ Reverb สองตัวแยกบนเสียงร้อง กีตาร์ และซินธ์เบลล์แล้วแพนคนละฝั่งเพื่อสร้างมิติเสียง</p>
+      <p>ส่วนเรื่องแหล่งกำเนิดเสียงอย่าง Kick หรือ Snare พีสต้าร์พิ้งให้ความสำคัญกับซอร์สตั้งต้น โดยเลือกใช้ปลั๊กอินซินธิไซเซอร์ (Synthesizer) หรือปลั๊กอินอย่าง UJAM แล้วนำมาปรับแต่งและปั้น EQ ต่อเอง เพื่อให้ได้ซาวด์ที่เข้ากับเพลงนั้น ๆ</p>
+      <p>ขณะเดียวกัน พีสต้าร์พิ้งก็ยังชอบความเรียบง่ายและเป็นธรรมชาติของเสียงกีตาร์โปร่งกับเสียงร้องสด ๆ สำหรับเพลงของตัวเองจึงเลือกที่จะไม่ใช้ Auto-Tune เลย เพราะรู้สึกว่าคาแรกเตอร์ของมันยังไม่ค่อยเข้ากับเนื้อเสียงและวิธีการร้องของตัวเองเท่าไหร่ ส่วนเครื่องดนตรีคู่ใจจะชอบกีตาร์ Fender โดยเฉพาะกีตาร์โปร่งที่บางรุ่นคอเรียวบางจับง่าย</p>
 
       
       </div>
-      <div class="pp-bio-card pp-card-rail">
-      <h3>ที่มาของโลโก้ Peacetar Pink</h3>
-      <p>โลโก้ของ Peacetar Pink ได้แรงบันดาลใจจากปิ๊กกีตาร์ทรงหนาขนาดเล็กที่ใช้เล่นประจำ ผสานกับตัว T จากชื่อ "ต้า" ที่ผ่ากลางแยกเป็นสีชมพูและสีขาวบนพื้นหลังสีดำ ซึ่งเป็น 3 สีหลักที่ตัดกันลงตัว ปิดท้ายด้วยจุด 2 จุดสีชมพูและขาวที่เป็นความคุ้นเคยเวลาพิมพ์ข้อความติดตัวมาตั้งแต่ช่วงเริ่มหัดเล่นดนตรี</p>
-
-      
-      </div>
-      <div class="pp-bio-card pp-card-blush">
+<div class="pp-bio-card">
       <h3>ผลงานเพลง</h3>
-      <p>Peacetar Pink เริ่มเผยแพร่ผลงานเพลงอย่างเป็นทางการในปี พ.ศ. 2569 ขณะมีอายุ 26 ปี ปัจจุบันมีผลงานเผยแพร่แล้วมากกว่า 4 เพลง และยังมีเพลงที่แต่งไว้และเดโมที่เตรียมไว้สำหรับการเผยแพร่ในอนาคต</p>
+      <p>Peacetar Pink เริ่มเผยแพร่ผลงานเพลงอย่างเป็นทางการในปี พ.ศ. 2568 ขณะมีอายุ 25 ปี ปัจจุบันมีผลงานเผยแพร่แล้วมากกว่า 4 เพลง และยังมีเพลงที่แต่งไว้และเดโมที่เตรียมไว้สำหรับการเผยแพร่ในอนาคต</p>
       <p>ตัวอย่างผลงานเพลง ได้แก่</p>
-      <ul><li>เพลงยาย</li><li>ผีเสื้อตัวอ้วน</li><li>ต่อให้พยายามสักแค่ไหน</li><li>วิง</li></ul>
+      <ul><li>ยาย (Demo)</li><li>ผีเสื้อตัวอ้วน</li><li>ต่อให้พยายามสักแค่ไหน</li><li>วิง</li><li>พิชิตชัย</li></ul>
 
       
       </div>
-      <div class="pp-bio-card pp-card-frame">
+      <div class="pp-bio-card">
       <h3>ความสนใจส่วนตัว</h3>
       <p>นอกจากดนตรีแล้ว ยังมีความสนใจด้านการวาดภาพ ซึ่งเป็นกิจกรรมที่ทำมาตั้งแต่วัยเด็ก รวมถึงชอบทำอาหารและเล่นกีฬา โดยกีฬาที่เล่นได้ค่อนข้างดีคือเซปักตะกร้อ</p>
       <p>อีกหนึ่งงานอดิเรกที่ชื่นชอบคือการเล่นวิดีโอเกม โดยสนใจเกมที่เน้นทักษะและความสามารถของผู้เล่น เช่น Naraka: Bladepoint, RoV และ PUBG รวมถึงเกมที่มีงานภาพและกราฟิกที่ชื่นชอบ เช่น God of War</p>
@@ -1910,31 +2004,31 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
 
       
       </div>
-      <div class="pp-bio-card pp-card-accent">
+      <div class="pp-bio-card">
       <h3>Artist Profile · ข้อมูลศิลปิน</h3>
       <div class="profile-table-wrap"><table class="profile-table"><tbody>
-        <tr><th>ชื่อศิลปิน</th><td>Peacetar Pink</td></tr><tr><th>ชื่อจริง</th><td>พิชิตชัย สมอาสา</td></tr><tr><th>ชื่อภาษาไทย</th><td>พีสต้าร์พิ้ง</td></tr><tr><th>วันเกิด</th><td>1 พฤศจิกายน 2542</td></tr><tr><th>ภูมิลำเนา</th><td>จังหวัดบึงกาฬ ประเทศไทย</td></tr><tr><th>ส่วนสูง</th><td>166 เซนติเมตร</td></tr><tr><th>แนวเพลง</th><td>Indie Rap, Pop, Trap Hip-Hop</td></tr><tr><th>ประเภทศิลปิน</th><td>Independent Artist</td></tr><tr><th>บทบาท</th><td>Songwriter, Singer, Music Producer</td></tr><tr><th>โปรแกรมผลิตเพลง</th><td>FL Studio</td></tr><tr><th>สถานที่ผลิตเพลง</th><td>Home Studio</td></tr><tr><th>เริ่มแต่งเพลง</th><td>อายุประมาณ 17 ปี</td></tr><tr><th>เริ่มศึกษาการผลิตเพลง</th><td>อายุประมาณ 19 ปี</td></tr><tr><th>เริ่มเผยแพร่ผลงาน</th><td>พ.ศ. 2569</td></tr><tr><th>ผลงานที่เผยแพร่</th><td>มากกว่า 4 เพลง</td></tr>
+        <tr><th>ชื่อศิลปิน</th><td>Peacetar Pink</td></tr><tr><th>ชื่อจริง</th><td>พิชิตชัย สมอาสา</td></tr><tr><th>ชื่อภาษาไทย</th><td>พีสต้าร์พิ้ง</td></tr><tr><th>วันเกิด</th><td>1 พฤศจิกายน 2542</td></tr><tr><th>ภูมิลำเนา</th><td>จังหวัดบึงกาฬ ประเทศไทย</td></tr><tr><th>ส่วนสูง</th><td>166 เซนติเมตร</td></tr><tr><th>แนวเพลง</th><td>Indie Rap, Pop, Trap Hip-Hop</td></tr><tr><th>ประเภทศิลปิน</th><td>Independent Artist</td></tr><tr><th>บทบาท</th><td>Songwriter, Singer, Music Producer</td></tr><tr><th>โปรแกรมผลิตเพลง</th><td>FL Studio</td></tr><tr><th>สถานที่ผลิตเพลง</th><td>Home Studio</td></tr><tr><th>เริ่มแต่งเพลง</th><td>อายุประมาณ 17 ปี</td></tr><tr><th>เริ่มศึกษาการผลิตเพลง</th><td>อายุประมาณ 19 ปี</td></tr><tr><th>เริ่มเผยแพร่ผลงาน</th><td>พ.ศ. 2568</td></tr><tr><th>ผลงานที่เผยแพร่</th><td>มากกว่า 4 เพลง</td></tr>
       </tbody></table></div>
     
       </div>
       </div>
 
     <div class="bio-en" id="bio-en" lang="en">
-      <h2>English Biography<span class="pp-vinyl pp-vinyl-head" role="button" tabindex="0" aria-label="แผ่นเสียงโลโก้ Peacetar Pink" title="แตะเพื่อหยุด/หมุน"><img src="peacetar-pink-watermark.png" alt=""></span></h2>
-      <div class="pp-bio-card pp-card-light">
+      <h2>English Biography</h2>
+      <div class="pp-bio-card">
       <h3>Peacetar Pink</h3>
       <p><strong>Peacetar Pink</strong> (Thai name: พีสต้าร์พิ้ง), whose real name is Phichitchai Som-asa, was born on November 1, 1999, in Bueng Kan, Thailand. He is 166 centimeters tall.</p>
 
       
       </div>
-      <div class="pp-bio-card pp-card-rail">
+      <div class="pp-bio-card">
       <h3>Background and Early Interests</h3>
       <p>He became interested in art during childhood, starting with drawing, and once dreamed of becoming an artist. His interest later shifted toward music, beginning with self-taught acoustic guitar. He subsequently practiced electric guitar and learned to play other instruments, including bass, drums, piano, keyboard, and flute, as well as the traditional Thai ram mana drum.</p>
       <p>At one point, he played bass in his school's traditional Thai folk band. He also briefly performed folk music at a restaurant once and entered a singing competition once, where he lost.</p>
 
       
       </div>
-      <div class="pp-bio-card pp-card-blush">
+      <div class="pp-bio-card">
       <h3>Music-Making Journey</h3>
       <p>Although quiet and imaginative by nature, Peacetar Pink liked sharing stories about past love and heartbreak with friends and younger peers. When friends were not always eager to listen, it sparked the idea to turn those stories into songwriting instead, alongside a desire to build his own path and a more stable life.</p>
       <p>He began practicing songwriting and singing at around 17. The first song he wrote has not been publicly released.</p>
@@ -1944,7 +2038,7 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
 
       
       </div>
-      <div class="pp-bio-card pp-card-frame">
+      <div class="pp-bio-card">
       <h3>Music Styles and Creative Process</h3>
       <p>Peacetar Pink’s main music styles are <strong>Indie Rap, Pop, and Trap Hip-Hop</strong>. His lyrics are mostly drawn from real-life stories and personal experiences, particularly love and personal feelings.</p>
       <p>His creative process often starts with playing guitar, which develops into a tune, melody, and lyrics. He prefers to produce his work independently, without co-writers or another producer creating the music for him.</p>
@@ -1952,7 +2046,7 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
 
       
       </div>
-      <div class="pp-bio-card pp-card-accent">
+      <div class="pp-bio-card">
       <h3>The Meaning Behind the Name Peacetar Pink</h3>
       <p>The name Peacetar Pink combines three words connected to what he seeks, his identity, and his personal preferences:</p>
       <ul>
@@ -1964,7 +2058,7 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
 
       
       </div>
-      <div class="pp-bio-card pp-card-studio">
+      <div class="pp-bio-card">
       <h3>Music Production and Mixing Approach</h3>
       <p>In songwriting and mixing, Peacetar Pink likes to experiment and adjust sounds by feel, even on subtle details that listeners might not immediately notice. When using compressors, he often chains several units together—leaving the earlier ones without actual compression just to capture the character and tonal color of each plugin, and applying real compression on the final unit. He also uses parallel processing to add low-end weight to vocals, and in some tracks applies two separate reverbs across vocals, guitar, and synth bell panned to opposite sides to create spatial depth.</p>
       <p>For drum sources such as kicks and snares, he pays close attention to the starting sound source—using synthesizer plugins or plugins like UJAM and tweaking and EQ-ing them further to get a sound that fits each track.</p>
@@ -1972,21 +2066,21 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
 
       
       </div>
-      <div class="pp-bio-card pp-card-light">
+      <div class="pp-bio-card">
       <h3>The Story Behind the Peacetar Pink Logo</h3>
       <p>The Peacetar Pink logo is inspired by the small, thick guitar pick he regularly plays with, combined with the letter "T" from his nickname "Tar" splitting the pick diagonally into pink and white on a black background—three core colors that contrast cleanly together. It is finished with two dots in pink and white, reflecting a habit of ending typed messages with two dots that he has carried since he first started learning music.</p>
 
       
       </div>
-      <div class="pp-bio-card pp-card-rail">
+      <div class="pp-bio-card">
       <h3>Music Releases</h3>
-      <p>Peacetar Pink began officially releasing music in 2026, at the age of 26. He currently has more than four released songs and has written additional songs and prepared demos for possible future release.</p>
+      <p>Peacetar Pink began officially releasing music in 2025, at the age of 25. He currently has more than four released songs and has written additional songs and prepared demos for possible future release.</p>
       <p>Examples of his released work include:</p>
-      <ul><li>Yai (ยาย)</li><li>Phisuea Tua Uan (ผีเสื้อตัวอ้วน)</li><li>Tor Hai Phayayam Sak Khae Nai (ต่อให้พยายามสักแค่ไหน)</li><li>Wing (วิง)</li></ul>
+      <ul><li>Yai (Demo) (ยาย)</li><li>Phisuea Tua Uan (The Chubby Butterfly / ผีเสื้อตัวอ้วน)</li><li>Tor Hai Phayayam Sak Khae Nai (ต่อให้พยายามสักแค่ไหน)</li><li>Wing (วิง)</li><li>Phichitchai (พิชิตชัย)</li></ul>
 
       
       </div>
-      <div class="pp-bio-card pp-card-blush">
+      <div class="pp-bio-card">
       <h3>Personal Interests</h3>
       <p>Outside music, he remains interested in drawing, an activity he has enjoyed since childhood. He also likes cooking and sports, and is fairly good at sepak takraw.</p>
       <p>Another hobby is playing video games, particularly games that emphasize player skill and ability, such as Naraka: Bladepoint, RoV, and PUBG. He also appreciates the visual design and graphics of games such as God of War.</p>
@@ -1994,10 +2088,10 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
 
       
       </div>
-      <div class="pp-bio-card pp-card-frame">
+      <div class="pp-bio-card">
       <h3>Artist Profile</h3>
       <div class="profile-table-wrap"><table class="profile-table"><tbody>
-        <tr><th>Artist Name</th><td>Peacetar Pink</td></tr><tr><th>Thai Name</th><td>พีสต้าร์พิ้ง</td></tr><tr><th>Real Name</th><td>Phichitchai Som-asa (พิชิตชัย สมอาสา)</td></tr><tr><th>Date of Birth</th><td>November 1, 1999</td></tr><tr><th>Hometown</th><td>Bueng Kan, Thailand</td></tr><tr><th>Height</th><td>166 cm</td></tr><tr><th>Genres</th><td>Indie Rap, Pop, Trap Hip-Hop</td></tr><tr><th>Artist Type</th><td>Independent Artist</td></tr><tr><th>Roles</th><td>Songwriter, Singer, Music Producer</td></tr><tr><th>Music Software</th><td>FL Studio</td></tr><tr><th>Production Location</th><td>Home Studio</td></tr><tr><th>Started Songwriting</th><td>Around age 17</td></tr><tr><th>Started Studying Music Production</th><td>Around age 19</td></tr><tr><th>First Official Releases</th><td>2026</td></tr><tr><th>Released Songs</th><td>4+</td></tr>
+        <tr><th>Artist Name</th><td>Peacetar Pink</td></tr><tr><th>Thai Name</th><td>พีสต้าร์พิ้ง</td></tr><tr><th>Real Name</th><td>Phichitchai Som-asa (พิชิตชัย สมอาสา)</td></tr><tr><th>Date of Birth</th><td>November 1, 1999</td></tr><tr><th>Hometown</th><td>Bueng Kan, Thailand</td></tr><tr><th>Height</th><td>166 cm</td></tr><tr><th>Genres</th><td>Indie Rap, Pop, Trap Hip-Hop</td></tr><tr><th>Artist Type</th><td>Independent Artist</td></tr><tr><th>Roles</th><td>Songwriter, Singer, Music Producer</td></tr><tr><th>Music Software</th><td>FL Studio</td></tr><tr><th>Production Location</th><td>Home Studio</td></tr><tr><th>Started Songwriting</th><td>Around age 17</td></tr><tr><th>Started Studying Music Production</th><td>Around age 19</td></tr><tr><th>First Official Releases</th><td>2025</td></tr><tr><th>Released Songs</th><td>4+</td></tr>
       </tbody></table></div>
     
       </div>
@@ -2005,7 +2099,7 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
   </section>
 
   <section id="ติดตาม">
-    <h2>ติดตาม<span class="pp-vinyl pp-vinyl-head" role="button" tabindex="0" aria-label="แผ่นเสียงโลโก้ Peacetar Pink" title="แตะเพื่อหยุด/หมุน"><img src="peacetar-pink-watermark.png" alt=""></span></h2>
+    <h2>ติดตาม</h2>
     <div class="pp-social-grid" aria-label="ช่องทางติดตาม">
       <a class="pp-soc" href="https://ffm.bio/m8bkawx" target="_blank" rel="noopener" aria-label="Spotify" title="Spotify (รวมทุกแพลตฟอร์ม)">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.59 14.42c-.18.3-.56.39-.86.21-2.36-1.44-5.33-1.77-8.83-.97-.34.08-.68-.13-.76-.47-.08-.34.13-.68.47-.76 3.83-.87 7.11-.5 9.77 1.13.3.18.39.56.21.86zm1.22-2.72c-.23.37-.71.49-1.08.26-2.7-1.66-6.82-2.14-10.01-1.17-.42.13-.86-.11-.99-.53-.13-.42.11-.86.53-.99 3.65-1.11 8.18-.57 11.29 1.35.37.23.49.71.26 1.08zm.11-2.83C14.68 8.95 9.33 8.77 6.23 9.71c-.49.15-1.01-.13-1.16-.62-.15-.49.13-1.01.62-1.16 3.56-1.08 9.48-.87 13.23 1.36.44.26.59.84.33 1.28-.26.44-.84.59-1.33.3z"/></svg>
@@ -2289,8 +2383,5 @@ section h2{display:inline-flex!important;align-items:center!important;gap:6px!im
 });
 })();
 </script>
-
-<a href="#ผลงาน" class="pp-vinyl pp-vinyl-fab" aria-label="ไปที่ผลงานเพลง Peacetar Pink" title="ไปที่ผลงานเพลง"><img src="peacetar-pink-watermark.png" alt=""></a>
-<script id="pp-vinyl-js">(function(){document.querySelectorAll(".pp-vinyl-head").forEach(function(v){function t(){document.querySelectorAll(".pp-vinyl").forEach(function(x){x.classList.toggle("paused");});}v.addEventListener("click",t);v.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();t();}});});})();</script>
 </body>
 </html>
