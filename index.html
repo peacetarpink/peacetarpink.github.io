@@ -2782,155 +2782,7 @@ header h1::after {
 </style>
 
 
-<style id="pp-depth-motion">
-/* Additive depth, living 2-dot glow, scroll hairline & responsive tactile feedback.
-   Does not remove or alter any copy, SEO, fonts, colors, or layout. */
 
-/* 1) Delicate living pink aura on the 2 signature dots (Hero h1 + Navbar wordmark) */
-@keyframes ppTwoDotsGlow {
-  0%, 100% {
-    transform: translateY(-0.55em) scale(1);
-    opacity: 0.9;
-    filter: drop-shadow(0 0 2px rgba(255, 59, 154, 0.32));
-  }
-  50% {
-    transform: translateY(calc(-0.55em - 3px)) scale(1.22);
-    opacity: 1;
-    filter: drop-shadow(0 0 8px rgba(255, 59, 154, 0.72));
-  }
-}
-@keyframes ppDotPulseGlow {
-  0%, 100% {
-    transform: scale(0.86);
-    opacity: 0.72;
-    box-shadow: 0 0 0 0 rgba(255, 59, 154, 0.25);
-  }
-  50% {
-    transform: scale(1.2);
-    opacity: 1;
-    box-shadow: 0 0 10px 2px rgba(255, 59, 154, 0.55);
-  }
-}
-header h1::after {
-  animation: ppTwoDotsGlow 3.2s ease-in-out infinite !important;
-  will-change: transform, opacity, filter;
-}
-.artist-wordmark::after {
-  animation: ppDotPulseGlow 2.4s ease-in-out infinite !important;
-  will-change: transform, opacity, box-shadow;
-}
-
-/* 2) Slim scroll progress hairline locked to the bottom edge of the top nav */
-.artist-nav {
-  position: sticky !important;
-}
-.artist-nav::after {
-  content: "" !important;
-  position: absolute !important;
-  left: 0 !important;
-  bottom: 0 !important;
-  height: 1.5px !important;
-  width: 100% !important;
-  background: linear-gradient(90deg, rgba(255, 59, 154, 0.35), #ff3b9a) !important;
-  transform-origin: left center !important;
-  transform: scaleX(var(--pp-scroll-progress, 0)) !important;
-  pointer-events: none !important;
-  transition: transform 0.08s linear !important;
-}
-
-/* 3) Subtle scroll-linked parallax wrapper depth on Hero image */
-header .hero-img {
-  translate: 0 var(--pp-hero-parallax, 0px);
-  transition:
-    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-    filter 0.45s ease !important;
-}
-
-/* 4) Extra responsive feedback beyond press-down dip (desktop hover + mobile tap) */
-header .btn:not(#_),
-.pp-work-bar a,
-#ติดตาม .pp-soc:not(#_):not(#__),
-#ติดตาม .pp-back-top:not(#_) {
-  overflow: hidden;
-  transition:
-    color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-    opacity 0.22s ease,
-    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1) !important;
-}
-header .btn:not(#_):hover,
-.pp-work-bar a:hover,
-#ติดตาม .pp-soc:not(#_):not(#__):hover,
-#ติดตาม .pp-back-top:not(#_):hover {
-  transform: translateY(-1px) !important;
-}
-#ติดตาม .pp-soc:not(#_):not(#__):hover svg {
-  transform: translateX(3px) scale(1.06) !important;
-}
-#ติดตาม .pp-soc:not(#_):not(#__):active::after,
-header .btn:not(#_):active::after,
-.pp-work-bar a:active::after,
-#ติดตาม .pp-back-top:not(#_):active::after {
-  transform: scaleX(1) !important;
-}
-
-/* 5) Crisp gentle depth lift when touching or hovering gallery & logo photos */
-#รูป .grid img,
-.pp-filmstrip img,
-.logo-origin-item img {
-  will-change: transform;
-}
-#รูป .grid img:active,
-.pp-filmstrip img:active,
-.logo-origin-item img:active {
-  transform: scale(0.982) translateY(1px) !important;
-  filter: brightness(1.05) !important;
-}
-
-/* 6) Keep prefers-reduced-motion accessible */
-@media (prefers-reduced-motion: reduce) {
-  header h1::after,
-  .artist-wordmark::after {
-    animation: none !important;
-    filter: none !important;
-    box-shadow: none !important;
-  }
-  .artist-nav::after {
-    display: none !important;
-  }
-  header .hero-img {
-    translate: 0 0 !important;
-  }
-}
-</style>
-
-<script id="pp-depth-motion-js">
-(function () {
-  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduced) return;
-  var ticking = false;
-  function updateDepth() {
-    ticking = false;
-    var doc = document.documentElement;
-    var scrollY = window.scrollY || doc.scrollTop || 0;
-    var maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
-    var progress = Math.min(1, Math.max(0, scrollY / maxScroll));
-    doc.style.setProperty('--pp-scroll-progress', progress.toFixed(4));
-    var heroShift = Math.min(28, scrollY * 0.08);
-    doc.style.setProperty('--pp-hero-parallax', heroShift.toFixed(1) + 'px');
-  }
-  function onScroll() {
-    if (!ticking) {
-      ticking = true;
-      window.requestAnimationFrame(updateDepth);
-    }
-  }
-  document.addEventListener('DOMContentLoaded', function () {
-    updateDepth();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll, { passive: true });
-  });
-})();
-</script>
 
 <style id="pp-booklet-snap-fix">
 /* Fix iOS Safari horizontal booklet snapping & clipped text:
@@ -2962,6 +2814,40 @@ header .btn:not(#_):active::after,
 #bio-th .pp-row .pp-photo,
 #bio-en .pp-row .pp-photo {
   padding: 0 !important;
+}
+</style>
+
+
+<style id="pp-dots-exact">
+/* Unified 2-dot motif: match .artist-wordmark::after to the Hero header h1::after diagonal pink+white dots */
+header h1::after {
+  width: 6px !important;
+  height: 6px !important;
+  border-radius: 50% !important;
+  background: #ff3b9a !important;
+  box-shadow: 10px -7px 0 -1px #f4f4f2 !important;
+  margin-left: 4px !important;
+  transform: translateY(-0.55em);
+  animation: ppTwoDots 3.2s ease-in-out infinite !important;
+}
+.artist-wordmark::after {
+  content: "" !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+  width: 5px !important;
+  height: 5px !important;
+  border-radius: 50% !important;
+  background: #ff3b9a !important;
+  box-shadow: 8px -5px 0 -1px #f4f4f2 !important;
+  margin: 0 0 1px 6px !important;
+  transform: translateY(-0.22em);
+  animation: ppTwoDots 3.2s ease-in-out infinite !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .artist-wordmark::after,
+  header h1::after {
+    animation: none !important;
+  }
 }
 </style>
 </head>
