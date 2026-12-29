@@ -2693,6 +2693,277 @@ header .hero-img {
 }
 </style>
 
+
+<style id="pp-restore-animations">
+/* Restore ALL original animations from 4d301a6b.html while keeping the approved colors, fonts, spacing, unboxed layout & Follow fix. */
+
+/* 1) Hero staggered entrance + subtle breathing */
+header .hero-img {
+  animation: ppSoftRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both,
+             ppHeroBreath 7s ease-in-out 1s infinite !important;
+  will-change: transform;
+}
+header .tag {
+  animation: ppSoftRise 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both !important;
+}
+header h1 {
+  animation: ppSoftRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both !important;
+}
+header .sub {
+  animation: ppSoftRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both !important;
+}
+header .btn {
+  animation: ppSoftRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.42s both !important;
+}
+header .lang-nav {
+  animation: ppSoftRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.52s both !important;
+}
+
+/* 2) Signature 2-dot pulse/glow animations (Hero h1 + Navbar wordmark) */
+header h1::after {
+  animation: ppTwoDots 3.2s ease-in-out infinite !important;
+}
+.artist-wordmark::after {
+  animation: ppDotPulse 2.4s ease-in-out infinite !important;
+}
+
+/* 3) Final logo artwork float + passing highlight sweep */
+.logo-origin-item:last-child {
+  overflow: hidden !important;
+}
+.logo-origin-item:last-child img {
+  animation: ppLogoFloat 5.8s ease-in-out infinite !important;
+  transform-origin: 50% 50% !important;
+}
+.logo-origin-item:last-child::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  z-index: 2 !important;
+  pointer-events: none !important;
+  top: -30% !important;
+  bottom: 22% !important;
+  left: 0 !important;
+  width: 34% !important;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.14), transparent) !important;
+  filter: blur(5px) !important;
+  animation: ppLogoSweep 6.5s ease-in-out infinite !important;
+}
+
+/* 4) Restore smooth scroll-reveal transitions so elements glide in as you scroll */
+:is(.pp-rv, .pp-rv-scale, .pp-rv-left):not(#_):not(#__) {
+  transition:
+    opacity 0.78s cubic-bezier(0.22, 1, 0.36, 1) var(--pp-delay, 0ms),
+    transform 0.78s cubic-bezier(0.22, 1, 0.36, 1) var(--pp-delay, 0ms) !important;
+}
+#รูป .grid img.pp-rv-scale,
+#ติดตาม .pp-soc.pp-rv-scale,
+#ติดตาม .pp-back-top.pp-rv {
+  transition:
+    opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1) var(--pp-delay, 0ms),
+    transform 0.72s cubic-bezier(0.22, 1, 0.36, 1) var(--pp-delay, 0ms) !important;
+}
+
+/* 5) Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  header .hero-img,
+  header .tag,
+  header h1,
+  header h1::after,
+  header .sub,
+  header .btn,
+  header .lang-nav,
+  .artist-wordmark::after,
+  .logo-origin-item:last-child img,
+  .logo-origin-item:last-child::after {
+    animation: none !important;
+  }
+}
+</style>
+
+
+<style id="pp-depth-motion">
+/* Additive depth, living 2-dot glow, scroll hairline & responsive tactile feedback.
+   Does not remove or alter any copy, SEO, fonts, colors, or layout. */
+
+/* 1) Delicate living pink aura on the 2 signature dots (Hero h1 + Navbar wordmark) */
+@keyframes ppTwoDotsGlow {
+  0%, 100% {
+    transform: translateY(-0.55em) scale(1);
+    opacity: 0.9;
+    filter: drop-shadow(0 0 2px rgba(255, 59, 154, 0.32));
+  }
+  50% {
+    transform: translateY(calc(-0.55em - 3px)) scale(1.22);
+    opacity: 1;
+    filter: drop-shadow(0 0 8px rgba(255, 59, 154, 0.72));
+  }
+}
+@keyframes ppDotPulseGlow {
+  0%, 100% {
+    transform: scale(0.86);
+    opacity: 0.72;
+    box-shadow: 0 0 0 0 rgba(255, 59, 154, 0.25);
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+    box-shadow: 0 0 10px 2px rgba(255, 59, 154, 0.55);
+  }
+}
+header h1::after {
+  animation: ppTwoDotsGlow 3.2s ease-in-out infinite !important;
+  will-change: transform, opacity, filter;
+}
+.artist-wordmark::after {
+  animation: ppDotPulseGlow 2.4s ease-in-out infinite !important;
+  will-change: transform, opacity, box-shadow;
+}
+
+/* 2) Slim scroll progress hairline locked to the bottom edge of the top nav */
+.artist-nav {
+  position: sticky !important;
+}
+.artist-nav::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  height: 1.5px !important;
+  width: 100% !important;
+  background: linear-gradient(90deg, rgba(255, 59, 154, 0.35), #ff3b9a) !important;
+  transform-origin: left center !important;
+  transform: scaleX(var(--pp-scroll-progress, 0)) !important;
+  pointer-events: none !important;
+  transition: transform 0.08s linear !important;
+}
+
+/* 3) Subtle scroll-linked parallax wrapper depth on Hero image */
+header .hero-img {
+  translate: 0 var(--pp-hero-parallax, 0px);
+  transition:
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.45s ease !important;
+}
+
+/* 4) Extra responsive feedback beyond press-down dip (desktop hover + mobile tap) */
+header .btn:not(#_),
+.pp-work-bar a,
+#ติดตาม .pp-soc:not(#_):not(#__),
+#ติดตาม .pp-back-top:not(#_) {
+  overflow: hidden;
+  transition:
+    color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.22s ease,
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+header .btn:not(#_):hover,
+.pp-work-bar a:hover,
+#ติดตาม .pp-soc:not(#_):not(#__):hover,
+#ติดตาม .pp-back-top:not(#_):hover {
+  transform: translateY(-1px) !important;
+}
+#ติดตาม .pp-soc:not(#_):not(#__):hover svg {
+  transform: translateX(3px) scale(1.06) !important;
+}
+#ติดตาม .pp-soc:not(#_):not(#__):active::after,
+header .btn:not(#_):active::after,
+.pp-work-bar a:active::after,
+#ติดตาม .pp-back-top:not(#_):active::after {
+  transform: scaleX(1) !important;
+}
+
+/* 5) Crisp gentle depth lift when touching or hovering gallery & logo photos */
+#รูป .grid img,
+.pp-filmstrip img,
+.logo-origin-item img {
+  will-change: transform;
+}
+#รูป .grid img:active,
+.pp-filmstrip img:active,
+.logo-origin-item img:active {
+  transform: scale(0.982) translateY(1px) !important;
+  filter: brightness(1.05) !important;
+}
+
+/* 6) Keep prefers-reduced-motion accessible */
+@media (prefers-reduced-motion: reduce) {
+  header h1::after,
+  .artist-wordmark::after {
+    animation: none !important;
+    filter: none !important;
+    box-shadow: none !important;
+  }
+  .artist-nav::after {
+    display: none !important;
+  }
+  header .hero-img {
+    translate: 0 0 !important;
+  }
+}
+</style>
+
+<script id="pp-depth-motion-js">
+(function () {
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) return;
+  var ticking = false;
+  function updateDepth() {
+    ticking = false;
+    var doc = document.documentElement;
+    var scrollY = window.scrollY || doc.scrollTop || 0;
+    var maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+    var progress = Math.min(1, Math.max(0, scrollY / maxScroll));
+    doc.style.setProperty('--pp-scroll-progress', progress.toFixed(4));
+    var heroShift = Math.min(28, scrollY * 0.08);
+    doc.style.setProperty('--pp-hero-parallax', heroShift.toFixed(1) + 'px');
+  }
+  function onScroll() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(updateDepth);
+    }
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    updateDepth();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+  });
+})();
+</script>
+
+<style id="pp-booklet-snap-fix">
+/* Fix iOS Safari horizontal booklet snapping & clipped text:
+   Make each page occupy 100% width with balanced side padding and strict snap stop. */
+#bio-th .pp-row,
+#bio-en .pp-row {
+  scroll-snap-type: x mandatory !important;
+  scroll-padding-inline: 0 !important;
+  -webkit-overflow-scrolling: touch !important;
+  overscroll-behavior-x: contain !important;
+}
+#bio-th .pp-row .pp-bio-card,
+#bio-en .pp-row .pp-bio-card,
+#bio-th .pp-row .pp-photo,
+#bio-en .pp-row .pp-photo {
+  flex: 0 0 100% !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  scroll-snap-align: start !important;
+  scroll-snap-stop: always !important;
+  border-right: 0 !important;
+}
+#bio-th .pp-row .pp-bio-card,
+#bio-en .pp-row .pp-bio-card {
+  padding: 24px 12px 24px 12px !important;
+  overflow-wrap: break-word !important;
+}
+#bio-th .pp-row .pp-photo,
+#bio-en .pp-row .pp-photo {
+  padding: 0 !important;
+}
+</style>
 </head>
 <body id="top">
 <div class="wrap">
