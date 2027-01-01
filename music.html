@@ -62,6 +62,12 @@
         "position": 1,
         "url": "https://peacetarpink.github.io/wing.html",
         "name": "วิง (Wing)"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://peacetarpink.github.io/yai.html",
+        "name": "ยาย (Yai)"
       }
     ]
   }
@@ -297,7 +303,12 @@
       <a class="song-row" href="wing.html" data-search="วิง wing">
         <span class="song-num">01</span>
         <span class="song-title">วิง<span class="song-en">Wing</span></span>
-        <span class="song-tag">เนื้อเพลง →</span>
+        <span class="song-tag">→</span>
+      </a>
+      <a class="song-row" href="yai.html" data-search="ยาย yai">
+        <span class="song-num">02</span>
+        <span class="song-title">ยาย<span class="song-en">Yai</span></span>
+        <span class="song-tag">→</span>
       </a>
     </div>
     <p class="empty" id="emptyMsg">ไม่พบเพลงที่ค้นหา</p>
@@ -310,13 +321,26 @@
 
   <script>
     (function () {
+      var listEl = document.getElementById('songList');
       var input = document.getElementById('searchInput');
-      var rows = [].slice.call(document.querySelectorAll('#songList .song-row'));
       var countEl = document.getElementById('songCount');
       var emptyMsg = document.getElementById('emptyMsg');
+      var skipFiles = { 'index.html': 1, 'music.html': 1, '404.html': 1 };
+
+      function getRows() {
+        return [].slice.call(listEl.querySelectorAll('.song-row'));
+      }
+
+      function hasSongFile(filename) {
+        var target = filename.toLowerCase();
+        return getRows().some(function (r) {
+          return (r.getAttribute('href') || '').toLowerCase() === target;
+        });
+      }
 
       function update() {
         var q = input.value.trim().toLowerCase();
+        var rows = getRows();
         var shown = 0;
         rows.forEach(function (row) {
           var hay = (row.getAttribute('data-search') || row.textContent || '').toLowerCase();
@@ -328,8 +352,69 @@
         emptyMsg.style.display = shown === 0 ? 'block' : 'none';
       }
 
-      countEl.textContent = rows.length + ' เพลง';
+      function appendSong(filename, titleText) {
+        if (hasSongFile(filename)) return;
+        var nextNum = getRows().length + 1;
+        var numStr = nextNum < 10 ? '0' + nextNum : '' + nextNum;
+        var a = document.createElement('a');
+        a.className = 'song-row';
+        a.href = filename;
+        a.setAttribute('data-search', titleText + ' ' + filename.replace(/\.html$/i, ''));
+        a.innerHTML =
+          '<span class="song-num">' + numStr + '</span>' +
+          '<span class="song-title"></span>' +
+          '<span class="song-tag">→</span>';
+        a.querySelector('.song-title').textContent = titleText;
+        listEl.appendChild(a);
+      }
+
+      function loadAutoSongs() {
+        var cacheKey = 'pp_auto_songs_v2';
+        try {
+          var cached = sessionStorage.getItem(cacheKey);
+          if (cached) {
+            JSON.parse(cached).forEach(function (item) { appendSong(item.f, item.t); });
+            update();
+            return;
+          }
+        } catch (e) {}
+
+        fetch('https://api.github.com/repos/peacetarpink/peacetarpink.github.io/contents/')
+          .then(function (r) { return r.ok ? r.json() : []; })
+          .then(function (files) {
+            if (!Array.isArray(files)) return;
+            var candidates = files.filter(function (item) {
+              var n = (item && item.name) || '';
+              return item.type === 'file' &&
+                /\.html$/i.test(n) &&
+                !skipFiles[n.toLowerCase()] &&
+                !/^google[a-z0-9]+\.html$/i.test(n) &&
+                !hasSongFile(n);
+            });
+            if (!candidates.length) return;
+            Promise.all(candidates.map(function (item) {
+              return fetch(item.name)
+                .then(function (r) { return r.ok ? r.text() : ''; })
+                .then(function (html) {
+                  if (!/property=["']og:type["'][^>]*content=["']music\.song["']/i.test(html)) return null;
+                  var hm = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i);
+                  var label = hm ? hm[1].replace(/<[^>]+>/g, '').trim() : item.name.replace(/\.html$/i, '');
+                  return { f: item.name, t: label };
+                })
+                .catch(function () { return null; });
+            })).then(function (items) {
+              var valid = items.filter(Boolean);
+              valid.forEach(function (it) { appendSong(it.f, it.t); });
+              try { sessionStorage.setItem(cacheKey, JSON.stringify(valid)); } catch (e) {}
+              update();
+            });
+          })
+          .catch(function () {});
+      }
+
+      update();
       input.addEventListener('input', update);
+      loadAutoSongs();
     })();
   </script>
 </body>
